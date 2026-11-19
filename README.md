@@ -4,5 +4,4 @@
 
 - 站点：https://bokhara.cc.cd/
 - 备用：https://xiao00425-spec.github.io/hello-world/
-- 源码：`index.html`（单文件，无外部依赖）
-- 历史：2K 三维地球版本见 commit `d319d6a` 中的 `index.html`
+- 源码：`index.html`
